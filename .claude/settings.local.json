@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'http://localhost:3000' -UseBasicParsing -TimeoutSec 5 | Select-Object StatusCode\" 2>&1 || echo \"前端未运行\")",
+      "Bash(powershell -Command \"try { Invoke-WebRequest -Uri 'http://localhost:8080/health' -UseBasicParsing -TimeoutSec 3 | Out-Null; Write-Host 'OK' } catch { Write-Host 'STOPPED' }\" 2>&1)",
+      "Bash(echo:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(ls:*)",
+      "Bash(taskkill:*)",
+      "Bash(rm:*)",
+      "Bash(powershell -Command \"Get-Process | Where-Object {$_.ProcessName -like '*class*'} | Stop-Process -Force\" 2>/dev/null; sleep 2; rm -f D:/coding/class_management/server/data/*.db* 2>/dev/null && echo \"Done\" || echo \"Still busy\")"
+    ]
+  }
+}

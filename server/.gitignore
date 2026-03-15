@@ -1,0 +1,41 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/server
+/bin
+
+# 测试
+*.test
+*.out
+coverage.txt
+
+# 依赖
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 环境配置
+.env.local
+.env.production
+
+# 数据文件
+data/*.db
+data/*.db-shm
+data/*.db-wal
+uploads/*
+!uploads/.gitkeep
+
+# 日志
+*.log
+logs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
